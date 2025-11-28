@@ -27,7 +27,11 @@ int APIENTRY wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE prev,
   FlutterWindow window(project);
   Win32Window::Point origin(10, 10);
   Win32Window::Size size(1280, 720);
+<<<<<<< HEAD
   if (!window.Create(L"gradlink_app_build", origin, size)) {
+=======
+  if (!window.Create(L"gradlinkk", origin, size)) {
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
     return EXIT_FAILURE;
   }
   window.SetQuitOnClose(true);

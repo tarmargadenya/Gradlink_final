@@ -1,10 +1,18 @@
 # Project-level configuration.
 cmake_minimum_required(VERSION 3.14)
+<<<<<<< HEAD
 project(gradlink_app_build LANGUAGES CXX)
 
 # The name of the executable created for the application. Change this to change
 # the on-disk name of your application.
 set(BINARY_NAME "gradlink_app_build")
+=======
+project(gradlinkk LANGUAGES CXX)
+
+# The name of the executable created for the application. Change this to change
+# the on-disk name of your application.
+set(BINARY_NAME "gradlinkk")
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
 
 # Explicitly opt in to modern CMake behaviors to avoid warnings with recent
 # versions of CMake.

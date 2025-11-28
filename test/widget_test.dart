@@ -8,12 +8,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
+<<<<<<< HEAD
 import 'package:gradlink_app_build/main.dart';
+=======
+import 'package:gradlinkk/main.dart';
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
+<<<<<<< HEAD
     await tester.pumpWidget(const MyApp());
+=======
+    await tester.pumpWidget(GradLinkKApp());
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);

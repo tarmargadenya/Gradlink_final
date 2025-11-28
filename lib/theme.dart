@@ -1,8 +1,12 @@
 import 'package:flutter/material.dart';
 
+<<<<<<< HEAD
 // ---------------------------------------------------------
 // GRADLINK COLOR PALETTE
 // ---------------------------------------------------------
+=======
+
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
 class GradLinkColors {
   static const primary = Color(0xFF1E88E5);      // Blue
   static const secondary = Color(0xFFFFA726);    // Orange
@@ -12,9 +16,13 @@ class GradLinkColors {
   static const textSecondary = Colors.black54;   // Medium grey text
 }
 
+<<<<<<< HEAD
 // ---------------------------------------------------------
 // TEXT STYLES
 // ---------------------------------------------------------
+=======
+
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
 class GradLinkTextStyles {
   static const headline = TextStyle(
     fontSize: 20,
@@ -34,9 +42,13 @@ class GradLinkTextStyles {
   );
 }
 
+<<<<<<< HEAD
 // ---------------------------------------------------------
 // BUTTON STYLES
 // ---------------------------------------------------------
+=======
+
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
 class GradLinkButtonStyles {
   static final ButtonStyle primaryButton = ElevatedButton.styleFrom(
     backgroundColor: GradLinkColors.primary,

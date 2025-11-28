@@ -1,6 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <application
+<<<<<<< HEAD
         android:label="gradlink_app_build"
+=======
+        android:label="gradlinkk"
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

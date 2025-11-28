@@ -1,6 +1,11 @@
 {
+<<<<<<< HEAD
     "name": "gradlink_app_build",
     "short_name": "gradlink_app_build",
+=======
+    "name": "gradlinkk",
+    "short_name": "gradlinkk",
+>>>>>>> 03d981529fac2f2d289d867ae41da0838ba08fec
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
